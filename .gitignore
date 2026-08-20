@@ -1,0 +1,17 @@
+# Environment & secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# User data
+input/
+output/
+
+# OS
+.DS_Store
